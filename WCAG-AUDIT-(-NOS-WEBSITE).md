@@ -107,5 +107,5 @@ bij de nos website zijn er veel interactieve elementen deze zijn duidelijk aange
 
 headings and landmarks test
 
-voor screenreaders is de nos website duidelijk ingericht. het enige wat ik opmerkte is dat de p ook werd voorgelezen dit maakt het minder overzichtelijk omdat je veel tekst gelijk hoort waardoor je de kopjes moeilijk uitelkaar kan halen of eiegnlij te veel informatie binnen krijgt. titels of kopjes alleen benoemen is overzichtelijker
+voor screenreaders is de nos website duidelijk ingericht. het enige wat ik opmerkte is dat de p ook werd voorgelezen dit maakt het minder overzichtelijk omdat je veel tekst gelijk hoort waardoor je de kopjes moeilijk uitelkaar kan halen of eigenlijk te veel informatie binnen krijgt. titels of kopjes alleen benoemen is overzichtelijker
 
